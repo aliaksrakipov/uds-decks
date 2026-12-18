@@ -178,10 +178,10 @@ S_TILES = '''<!-- · Выбери вход -->
   %s
   <div class="head"><div class="eyebrow">Вход</div><div class="h2">Выбери <em>вход</em> — и что на нём разрешено</div></div>
   <div class="tiles">
-    <div class="tile glass hi frag" data-step="1"><div class="tp">Start</div><div class="tc chrome">850 $</div><div class="td">1 пробная Pro · 210 дней · для себя<br><span class="ok">✓</span> аренда из корзины — <b>45 $/мес</b><br><span class="ok">✓</span> продажа из корзины — <b>400 $</b><br><span class="no">✕</span> своих лицензий нет</div></div>
+    <div class="tile glass hi frag" data-step="1"><div class="tp">Start Business</div><div class="tc chrome">850 $</div><div class="td">1 пробная Pro · 210 дней · для себя<br><span class="ok">✓</span> аренда из корзины — <b>45 $/мес</b><br><span class="ok">✓</span> продажа из корзины — <b>400 $</b><br><span class="no">✕</span> 0 своих лицензий</div></div>
     <div class="tile glass frag" data-step="2"><div class="tp">Business</div><div class="tc chrome">1 900 $</div><div class="td">2 свои лицензии<br><span class="ok">✓</span> аренда — <b>85 $/мес</b><br><span class="ok">✓</span> выкуп — <b>1 500 $</b></div></div>
     <div class="tile glass frag" data-step="3"><div class="tp">Premium</div><div class="tc chrome">3 950 $</div><div class="td">6 своих лицензий<br><span class="ok">✓</span> аренда — 85 $/мес<br><span class="ok">✓</span> выкуп — 1 500 $</div></div>
-    <div class="tile glass frag" data-step="4"><div class="tp">VIP</div><div class="tc chrome">6 350 $</div><div class="td">12 своих лицензий<br><span class="ok">✓</span> аренда · выкуп<br><b>1 000 $</b> за приглашённого партнёра VIP</div></div>
+    <div class="tile glass frag" data-step="4"><div class="tp">VIP</div><div class="tc chrome">6 350 $</div><div class="td">12 своих лицензий<br><span class="ok">✓</span> аренда · выкуп<br><b>1 000 $</b> за оптовую продажу VIP-пакета (12 лицензий)</div></div>
     <div class="tile glass frag" data-step="5"><div class="tp">3 VIP</div><div class="tc chrome">16 450 $</div><div class="td">36 своих лицензий<br><span class="ok">✓</span> всё<br><b>3 600 $</b> командный бонус</div></div>
   </div>
 </section>
@@ -192,12 +192,12 @@ S_RATES = '''<!-- · Ставки -->
   %s
   <div class="head"><div class="eyebrow">Ставки</div><div class="h2">Что платит клиент — <em>что получаешь ты</em></div></div>
   <div class="tbl">
-    <div class="thead-note">Корзина компании — для партнёра на Start. Своя лицензия — от Business и выше. Клиент платит одинаково в обоих случаях</div>
+    <div class="thead-note">Корзина компании — для партнёра на Start Business. Своя лицензия — от Business и выше. Клиент платит одинаково в обоих случаях</div>
     <table>
-      <tr><th></th><th>Клиент платит</th><th>Тебе · корзина компании (Start)</th><th>Тебе · своя лицензия</th></tr>
+      <tr><th></th><th>Клиент платит</th><th>Тебе · корзина компании (Start Business)</th><th>Тебе · своя лицензия</th></tr>
       <tr class="frag" data-step="1"><td><b>Аренда</b></td><td>130 $/мес</td><td class="acc">45 $ за каждый оплаченный месяц</td><td>85 $/мес</td></tr>
       <tr class="frag" data-step="2"><td><b>Продажа</b></td><td>1 500 $ единоразово + 50 $/мес</td><td class="acc">400 $</td><td>1 500 $ + 11 $/мес</td></tr>
-      <tr class="hl frag" data-step="3"><td><b>Окупаемость Start</b></td><td class="mut" colspan="3">850 $ возвращаются за две продажи из корзины — или за ~19 оплаченных месяцев аренды: например, 4 клиента × 5 месяцев</td></tr>
+      <tr class="hl frag" data-step="3"><td><b>Окупаемость Start Business</b></td><td class="mut" colspan="3">850 $ возвращаются за две продажи из корзины — или за ~19 оплаченных месяцев аренды: например, 4 клиента × 5 месяцев</td></tr>
     </table>
   </div>
 </section>
@@ -210,11 +210,11 @@ S_CALC = '''<!-- · Калькулятор -->
   <div class="calc">
     <div class="calc-ctl glass a" style="--i:0">
       <div class="calc-pk" id="pk">
-        <button type="button" data-pk="start" class="on">Start</button><button type="button" data-pk="business">Business</button><button type="button" data-pk="premium">Premium</button><button type="button" data-pk="vip">VIP</button><button type="button" data-pk="vip3">3 VIP</button>
+        <button type="button" data-pk="start" class="on">Start Business</button><button type="button" data-pk="business">Business</button><button type="button" data-pk="premium">Premium</button><button type="button" data-pk="vip">VIP</button><button type="button" data-pk="vip3">3 VIP</button>
       </div>
       <label class="calc-row"><span>Клиентов в аренду, в месяц</span><b id="cR">2</b><input type="range" id="iR" min="0" max="6" step="1" value="2"></label>
       <label class="calc-row"><span>Продаж лицензии, в месяц</span><b id="cB">0</b><input type="range" id="iB" min="0" max="3" step="1" value="0"></label>
-      <label class="calc-row"><span>Партнёров VIP приглашаешь, в месяц</span><b id="cP">0</b><input type="range" id="iP" min="0" max="3" step="1" value="0"></label>
+      <label class="calc-row"><span>Продаж VIP-пакетов (12 лицензий), в месяц</span><b id="cP">0</b><input type="range" id="iP" min="0" max="3" step="1" value="0"></label>
       <label class="calc-row"><span>Горизонт, месяцев</span><b id="cM">12</b><input type="range" id="iM" min="1" max="24" step="1" value="12"></label>
       <div class="calc-note" id="calcNote"></div>
     </div>
@@ -253,7 +253,7 @@ S_ZERO = '''<!-- · Старт без окружения -->
     <div class="card glass frag" data-step="1">
       <div class="n viol">01</div>
       <div class="k">Заведения рядом</div>
-      <div class="v">Приложение у тебя на телефоне — пробная Pro-лицензия. Демо занимает 5 минут и делается у стойки, а не по телефону</div>
+      <div class="v">Приложение у тебя на телефоне — Trial-лицензия Pro. Показ занимает 5 минут и делается у стойки, а не по телефону</div>
     </div>
     <div class="card glass frag" data-step="2">
       <div class="n viol">02</div>
@@ -286,7 +286,7 @@ S_90DAYS = '''<!-- · Первые 90 дней -->
     <div class="card glass frag" data-step="2">
       <div class="n viol">02</div>
       <div class="k">Месяц 1</div>
-      <div class="v">Десять демо в заведениях рядом. Цель — первый клиент в аренде из корзины и понимание, какие возражения повторяются</div>
+      <div class="v">Десять показов в заведениях рядом. Цель — первый клиент в аренде из корзины и понимание, какие возражения повторяются</div>
     </div>
     <div class="card glass frag" data-step="3">
       <div class="n viol">03</div>
@@ -327,7 +327,7 @@ slides = [
     orig('31 ·'),
     orig('32 ·', [('в левой и правой команде появляется по партнёру с таким же пакетом',
                    'два партнёра твоей команды берут такой же пакет')]),
-    orig('36 ·', [('партнёр твоей структуры', 'партнёр твоей команды')]),
+    orig('36 ·', [('партнёр твоей структуры', 'партнёр твоей команды'), ('1,25 $/мес', '1–1,5 $/мес')]),
     S_ROLE,
     S_ZERO,
     orig('15 ·', [('Эффективная партнёрская сеть', 'Живое партнёрское сообщество')]),
@@ -416,10 +416,10 @@ V3_JS = '''
 // Своя лицензия (Business+): аренда 85 $/мес, выкуп 1 500 $ (+11 $/мес) — цифры маркетинг-плана из деки.
 (function(){
   var PK = {
-    start:    { price: 850,   lic: 0,  rent: 45, sale: 400,  saleSub: 0,  label: 'Start: своих лицензий нет — ставки корзины компании (45 $/мес, 400 $). Продажи тоже из корзины.' },
+    start:    { price: 850,   lic: 0,  rent: 45, sale: 400,  saleSub: 0,  label: 'Start Business: 0 своих лицензий — ставки корзины компании (45 $/мес, 400 $). Продажи тоже из корзины.' },
     business: { price: 1900,  lic: 2,  rent: 85, sale: 1500, saleSub: 11, label: 'Business: 2 свои лицензии — 85 $/мес аренда или 1 500 $ выкуп. Продать больше двух своих нельзя.' },
     premium:  { price: 3950,  lic: 6,  rent: 85, sale: 1500, saleSub: 11, label: 'Premium: 6 своих лицензий — 85 $/мес или 1 500 $.' },
-    vip:      { price: 6350,  lic: 12, rent: 85, sale: 1500, saleSub: 11, label: 'VIP: 12 своих лицензий. Бонус 1 000 $ за приглашённого партнёра VIP, 600 $ за каждую пару.' },
+    vip:      { price: 6350,  lic: 12, rent: 85, sale: 1500, saleSub: 11, label: 'VIP: 12 своих лицензий. Бонус 1 000 $ за оптовую продажу VIP-пакета по твоей рекомендации, 600 $ за каждую пару.' },
     vip3:     { price: 16450, lic: 36, rent: 85, sale: 1500, saleSub: 11, label: '3 VIP: 36 своих лицензий. Командный бонус 3 600 $ за пару партнёров 3 VIP.' }
   };
   var PARTNER_BONUS = 1000, TEAM_BONUS = 600, PARTNER_SUB = 3;
